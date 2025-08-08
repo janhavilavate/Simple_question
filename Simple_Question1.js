@@ -55,9 +55,9 @@ console.log("The greatest number is:", greatest);
 //6.answer
 let year = 2024; 
 if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
-  console.log(year + " is a leap year.");
+  console.log( "leap year");
 } else {
-  console.log(year + " is not a leap year.");
+  console.log("not a leap year");
 }
 //8.answer
 let marks = prompt("Enter marks (0–100):");
@@ -181,6 +181,7 @@ function Largestnum(a, b, c) {
 }
 result2 = Largestnum(100,300,200);
 console.log(result2); 
+
 
 
 
